@@ -1,0 +1,28 @@
+Functional requirements:
+1. User should be able to see the list of restaurants
+2. User should be able to choose dishes and add them to cart
+3. When cart is opened, user should be able to see the list of items in the cart and the total amount and the bill summary(Bill summary service)
+4. One user proceeds to payment, user should be able to make the payment
+5. The user should be able to see the order status and track the driver from the moment the order is placed
+6. The Hotel manager should be able to look at the order
+7. The driver should be able to to see the restaurant location and once the order the picked up, the driver should be able to see the user's location
+8. The user should be give ratings for the order
+
+Core entities:
+
+User will have a cart, location, payment details
+Restaurant
+Item/Dish-veg/non veg
+cart-list of Items
+Hotel will have list of items
+Hotel manager
+Driver will have location and list of orders
+Location
+
+Relationships:
+
+User has a cart, many orders
+City has many restaurants
+Restaurant has many dishes/items
+Cart has many items
+Order will have multiple items
